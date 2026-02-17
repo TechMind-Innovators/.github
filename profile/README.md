@@ -1,4 +1,4 @@
-# TechMind Innovators
+#TechMind Innovators
 
 **Advancing education through digital transformation research and open-source knowledge sharing.**
 
